@@ -1,0 +1,46 @@
+{
+  "blogs": [
+    {
+      "id": "post-1",
+      "title": "Introduction to JSON",
+      "author": "Jane Doe",
+      "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format..."
+    },
+    {
+      "id": "post-2",
+      "title": "Building a Simple Blog with React",
+      "author": "John Smith",
+      "content": "This tutorial will guide you through creating a basic blog application using React..."
+    },
+    {
+      "id": "f52f",
+      "title": "net ninja react tutorial",
+      "content": "compltet ",
+      "author": "Jane Doe"
+    },
+    {
+      "id": "f175",
+      "title": "REact",
+      "content": "jsh iudfh jb ksdjfh",
+      "author": "John Smith"
+    },
+    {
+      "id": "7528",
+      "title": "REact dfr",
+      "content": "jsh iudfh jb ksdjfh",
+      "author": "John Smith"
+    },
+    {
+      "id": "c5db",
+      "title": "sds",
+      "content": "afsdf",
+      "author": "John Smith"
+    },
+    {
+      "id": "628d",
+      "title": "deleting blog",
+      "content": "blog content...... and goes onnn.....",
+      "author": "John Smith"
+    }
+  ]
+}

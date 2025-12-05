@@ -1,0 +1,51 @@
+{
+    "todo": [
+        {
+            "id": "a1b2c3d4",
+            "title": "Buy groceries",
+            "description": "Milk, eggs, bread, cheese, and vegetables.",
+            "dueDate": "2025-12-07",
+            "priority": "High",
+            "completed": false,
+            "tags": [
+                "personal",
+                "shopping"
+            ]
+        },
+        {
+            "id": "e5f6g7h8",
+            "title": "Finish project report",
+            "description": "Complete the analysis section and proofread the entire document.",
+            "dueDate": "2025-12-10",
+            "priority": "High",
+            "completed": false,
+            "tags": [
+                "work",
+                "reporting"
+            ]
+        },
+        {
+            "id": "i9j0k1l2",
+            "title": "Call mom",
+            "description": "Check in and chat about weekend plans.",
+            "dueDate": "2025-12-06",
+            "priority": "Medium",
+            "completed": true,
+            "tags": [
+                "personal",
+                "family"
+            ]
+        },
+        {
+            "id": "m3n4o5p6",
+            "title": "Schedule dentist appointment",
+            "description": "Find a convenient time for a check-up.",
+            "dueDate": "2025-12-15",
+            "priority": "Low",
+            "completed": false,
+            "tags": [
+                "health"
+            ]
+        }
+    ]
+}
