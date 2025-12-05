@@ -1,0 +1,18 @@
+.success {
+    color: green;
+}
+.error {
+    color: red;
+}
+.done {
+    color: blue;
+}
+/* .border(color) {
+    border: 1px solid {color};
+    border-radius: 2px;
+} */
+.roundBorder {
+    border: 2px solid #9999fcdc;
+    border-radius: 20px;
+    background-color: #9999fcdc;
+}
